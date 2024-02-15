@@ -104,7 +104,9 @@ Tip: We can get ParameterNode's name
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/11d1d9d2-0399-4501-b7bf-3e1fbffc75a0)
 
 When we get a name - 'Emissive Tex' , Just find Key Words 'Emissive',  If it have the Key Words, We will Edit its Group named 'Emissive'
+
 When we get a name - 'Noise1 Tex' , Just find Key Words 'Noise',  If it have the Key Words, We will Edit its Group named 'Noise'
+
 When we get a name - 'Ref Tex' , Just find Key Words 'Ref',  If it have the Key Words, We will Edit its Group named 'Ref'
 
 Click 'Open Config Folder' , and open 'AutoGroup.ini'
@@ -188,5 +190,167 @@ God will give you a mask!!
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/cc72c6d5-4581-4c3e-baaf-81eeb2efa3f5)
 
+There are all Magic Number:
 
+1 - R . 2 - G . 3 - B . 4 - A
+
+5 - RGB . 6 - RGBA . 7 - RG . 
+
+11 - ShowPinName 
+
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/8fbea380-58ce-433c-bc53-eb7cbb0ce31d)
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/df0f8480-3b42-4e5a-8e13-59599bfad32e)
+
+
+
+But , the Number 11 is a Very Magic Number.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/8d2d4c51-3c2f-4988-9bc7-607462ba9aaa)
+
+Normal case:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/272af20a-7ffd-414d-951e-2d26b2229c90)
+
+Use Number 11: Select A Node , Enter Number 11 ,Click 'Add Mask Pin'
+
+This Node Show its 'Channel Name'  -  'R'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/ed28c442-b87c-491e-99ea-50b38d44ba28)
+
+Hide its Channel Name:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/f5f9d91b-5f3b-453e-a8bf-5fc309995b5e)
+
+Click Again:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/b1b02ed5-4133-4b53-b02e-6a85ba1d9977)
+
+Names Back!
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/6769fc28-0152-4de7-94ee-74ba83f17abe)
+
+## 2.4 Create Nodes
+Human is lazy.
+
+Now ,Follow ME!  Create A Node. Like this:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/d0e630ab-130f-46c6-9633-4fdb8a4a3d9f)
+
+Select this node.  Click 'TestNode1' Button
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/ef6711d3-4d89-4965-a093-9b6703ac2f7b)
+
+God will give you Someeeeeeeeeee Nodes.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/64d51491-0ce3-4434-bf33-8ce8581eee6b)
+
+Even A Special Node: What is the fucking 'Lerp' ?
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/99bfd8f2-4af8-4bc1-b8f0-0736885a6f86)
+
+OK, When you Use 'Add Mask Pin' to modify A Node , you can copy the Node code to Other Lazy Human,
+
+He Copy Your Node To His Material , He can get the same Node as yours.
+
+Eg: I have a UV Node,  and I use Magic Number to change it , I can give you the special changed Node.
+
+
+What !?  Why ?  How ?
+
+How can I give you these node ? 
+
+Open Config Folder
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/a3f8c5fa-69e1-4d10-b356-c496e09301ad)
+
+You can see the two file
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/f271b913-ca24-4b2f-bc2c-6e1280d404a5)
+
+Folder 'AddNodeFile' have 2 Text File,  and the file saved MaterialNode Code.
+
+When You  Click 'TestNode1' Button ,  I Copy a file content to Your Windows Cilipboard . And Paste in MaterialEditor.
+
+So you get some nodes.
+
+### Create Your Nodes
+
+Follow Me. Create some nodes:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/6190fc2d-e1f1-4187-80e2-636ad748e16e)
+
+Select Them, and Ctrl+C Copy Code.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/fa09e460-0259-4331-acb0-0e5e25296a64)
+
+Open 'AddNodeFile' Folder
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/d63f3033-4fb7-4d4f-b3ea-18b4270222bd)
+
+Create a File named '3.txt'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/fe9b316c-866f-44ae-b731-1a2be87ae44b)
+
+Paste MaterialNode Code to 3.txt , and save file.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/522a698f-c4e6-4cf8-a266-745ded50bf34)
+
+Open 'AddNodeFile.ini'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/9a30946a-a541-487c-a950-bf6d4cdbe5fe)
+
+You can see this:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/c096a46a-252d-4c0c-b6a4-c3cf542611a7)
+
+Change 'Num' to 3 , because 'AddNodeFile' Folder have 3 txt file.
+
+in [name] , Add '3=YourNodeName'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/0946ca6a-7c8c-4d8a-ac72-92a34b63edd9)
+
+Save file .  Then back to UnrealEngine. Click 'Refresh Button'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/91142d42-9971-4f94-8c0a-ccd325c24183)
+
+Now , you can see 'YourNodesName'.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/846f42d8-e074-4e19-b34e-8d24620ea12d)
+
+Create A node.. Select it , and Click 'YourNodesName' Button
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/99da1073-0838-4531-b946-1b425ca3a744)
+
+You can get what you saved nodes.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/e2e92cde-eead-4489-9e14-15a69fd1ebf2)
+
+What is that:
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/ff6404fe-c2a5-4af1-bdf5-8f7289b398b6)
+
+just Relative Position, when paste nodes , node's position will Add this number.
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/b64dcd41-4bb2-4447-bb11-77e6993e8ca9)
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/72962a47-3a94-4119-9aa6-bde4859f970c)
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/c4e70a14-e326-4ddd-9719-a77ac15a5a17)
+
+
+Select this Special node , and click 'YourNodesName'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/f8578393-6c72-4d66-9cbc-57272598f57e)
+
+RootoffsetX and RootoffsetY : 0
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/b4ca03d7-8238-4863-949d-96d1446406ed)
+
+RootoffsetX and RootoffsetY : 100 , 800
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/a62ba02a-5591-4769-9346-5b108a5e7131)
+
+You can see different position by Edit Offset Number.
 
