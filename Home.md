@@ -150,7 +150,9 @@ Click 'Open Config Folder' , Open 'AutoGroup.ini'.
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/66b73e64-fcf1-4219-ae58-79436b7c5b95)
 
-Back to Unreal Engine. Select Node ,Click 'Auto Group' 
+Back to Unreal Engine. 
+
+Select Node ,Click 'Auto Group' 
 
 Tip: Do not forget Apply !
 
@@ -159,7 +161,32 @@ Tip: Do not forget Apply !
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/b0524a36-a39c-4838-8978-cab41dd6b368)
 
+Good, 'Opacity Multiply' has its Group.
 
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/8830e012-6404-41ff-a698-26f304397a1b)
+
+## 2.3 Add Mask Pin
+Sometimes , I need a Mask Node to break channel.
+
+But I am lazy . i do not want to create Mask Node.
+
+So .....
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/1b2802c2-3b03-4930-a4a4-2f8baeab3529)
+
+You know, when we use MaterialParameterCollection(MPC) , we must create a Mask Node. wtf ???
+
+MPC give you a float4 data , and you just need float3 , you have to use Mask. What A Fucking Node!!!
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/be63ea80-1397-45a4-9c65-bf914416a21f)
+
+Select a node , and enter Magic Number , click 'Add Mask Pin'
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/4cef6e33-33b2-4f7f-9dbf-6756e7813a97)
+
+God will give you a mask!!
+
+![image](https://github.com/AKaKLya/MatHelper/assets/67385510/cc72c6d5-4581-4c3e-baaf-81eeb2efa3f5)
 
 
 
