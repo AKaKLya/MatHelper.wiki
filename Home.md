@@ -333,6 +333,8 @@ What is that:
 
 just Relative Position, when paste nodes , node's position will Add this number.
 
+You can see different position by Edit Offset Number.
+
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/b64dcd41-4bb2-4447-bb11-77e6993e8ca9)
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/72962a47-3a94-4119-9aa6-bde4859f970c)
@@ -352,5 +354,5 @@ RootoffsetX and RootoffsetY : 100 , 800
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/a62ba02a-5591-4769-9346-5b108a5e7131)
 
-You can see different position by Edit Offset Number.
+
 
