@@ -271,7 +271,7 @@ You can see the two file
 
 Folder 'AddNodeFile' have 2 Text File,  and the file saved MaterialNode Code.
 
-When You  Click 'TestNode1' Button ,  I Copy a file content to Your Windows Cilipboard . And Paste in MaterialEditor.
+When You  Click 'TestNode1' Button ,  I Copy a file content to Your Windows Clipboard. And Paste in MaterialEditor.
 
 So you get some nodes.
 
