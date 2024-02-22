@@ -9,7 +9,7 @@
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/0f275190-199a-4eb5-b611-6dd983fcef5f)
 
-Drop it to The Right Area.
+Drag it to The Right Area.
 
 ![image](https://github.com/AKaKLya/MatHelper/assets/67385510/8dddac6f-0a24-47c9-971e-a1f4645f1522)
 
